@@ -7,6 +7,22 @@ This Repository is created for ICP submissions and Lab Assignment submissions of
 
 Installed the required softwares during tutorial1 and attached are the screenshots for reference.
 
-Github:
-
+1. Git Hub Desktop:
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Github.png)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Github%20Desktop.png)
+2. zenhub
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Zenhub.png)
+3. Creatly
+https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Creatly.png
+https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Creatly%20Account.png
+4. Webstorm
+https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Webstorm.png
+5. Android studio
+https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Android%20Studio.png
+6. Bracket
+https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Brackets.png
+7. Ionic
+https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Ionic.png
+8. Node and NPM
+https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Node%20and%20NPM.png
 
