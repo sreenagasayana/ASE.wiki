@@ -13,16 +13,16 @@ Installed the required softwares during tutorial1 and attached are the screensho
 2. zenhub
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Zenhub.png)
 3. Creatly
-https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Creatly.png
-https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Creatly%20Account.png
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Creatly.png)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Creatly%20Account.png)
 4. Webstorm
-https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Webstorm.png
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Webstorm.png)
 5. Android studio
-https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Android%20Studio.png
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Android%20Studio.png)
 6. Bracket
-https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Brackets.png
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Brackets.png)
 7. Ionic
-https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Ionic.png
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Ionic.png)
 8. Node and NPM
-https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Node%20and%20NPM.png
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Node%20and%20NPM.png)
 
