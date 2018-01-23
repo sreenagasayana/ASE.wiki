@@ -8,8 +8,8 @@ This Repository is created for ICP submissions and Lab Assignment submissions of
 Installed the required softwares during tutorial1 and attached are the screenshots for reference.
 
 1. Git Hub Desktop:
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Github.png)
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Github%20Desktop.png)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Github.png)
 2. zenhub
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Zenhub.png)
 3. Creatly
