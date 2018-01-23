@@ -20,7 +20,7 @@
 
 `TeaMail ID: hgq2v@mail.umkc.edu`
 
-`Professor : Dr.Yung Yung Lee
+`Professor : Dr.Yung Yung Lee`
 
 MyGithub
 
@@ -49,4 +49,13 @@ Installed the required softwares during tutorial1 and attached are the screensho
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Ionic.png)
 8. Node and NPM
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Node%20and%20NPM.png)
+
+**Responsibilities of Team member1:**
+Installed all the mentioned softwares in the checklist in our respective systems.
+
+**Responsibilities of Team member2:**
+Installed all the mentioned softwares in the checklist in our respective systems.
+
+Please find the Wiki link of Team member2:
+https://github.com/harimanasag/ASE/wiki/ICP1-Installed-Softwares
 
