@@ -16,6 +16,9 @@ Installed the required softwares during tutorial1 and attached are the screensho
 1. Git Hub Desktop:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Github%20Desktop.png)
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Github.png)
+   Git Shell
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Gitshell.png)
+
 2. zenhub
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Zenhub.png)
 3. Creatly
