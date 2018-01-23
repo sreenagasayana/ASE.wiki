@@ -1,7 +1,13 @@
-Name : Sree Naga Sayana
-Class Id : 55
-Mail-id : ssmbg@mail.umkc.edu
-Professor : Dr.Yung Yung Lee
+## ICP1
+### Screenshots of the Installed Softwares
+
+`Name: Sree Naga Sayana`
+
+`Class ID : 55`
+
+`Mail ID: ssmbg@mail.umkc.edu`
+
+`Professor : Dr.Yung Yung Lee`
 
 This Repository is created for ICP submissions and Lab Assignment submissions of Advanced Software Engineering CS-5551.
 
