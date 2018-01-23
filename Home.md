@@ -19,7 +19,7 @@ Installed the required softwares during tutorial1 and attached are the screensho
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Webstorm.png)
 5. Android studio
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Android%20Studio.png)
-6. Bracket
+6. Brackets
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Brackets.png)
 7. Ionic
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP1/Source/Ionic.png)
