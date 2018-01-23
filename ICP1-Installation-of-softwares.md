@@ -1,13 +1,26 @@
 ## ICP1
 ### Screenshots of the Installed Softwares
 
-`Name: Sree Naga Sayana`
+`Team member1 Details:`
 
-`Class ID : 55`
+` Name: Sree Naga Sayana`
 
-`Mail ID: ssmbg@mail.umkc.edu`
+`Class ID : 33`
+
+`TeaMail ID: ssmbg@mail.umkc.edu`
 
 `Professor : Dr.Yung Yung Lee`
+
+
+`Team member2 Details:`
+
+` Name: Hari Manasa Ganganagunta`
+
+`Class ID : 5`
+
+`TeaMail ID: hgq2v@mail.umkc.edu`
+
+`Professor : Dr.Yung Yung Lee
 
 MyGithub
 
