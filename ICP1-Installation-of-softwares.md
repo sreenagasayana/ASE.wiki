@@ -1,7 +1,7 @@
 ## ICP1
 ### Screenshots of the Installed Softwares
 
-`Team member1 Details:`
+**Team member1:**
 
 ` Name: Sree Naga Sayana`
 
@@ -12,7 +12,7 @@
 `Professor : Dr.Yung Yung Lee`
 
 
-`Team member2 Details:`
+**Team member2:**
 
 ` Name: Hari Manasa Ganganagunta`
 
