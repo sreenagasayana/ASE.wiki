@@ -33,30 +33,31 @@ Display of the User Interface of the weather web application:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/GUI.png)
 
 **When Valid data is entered into the fields:**
-**Case1:** State :MO 
-           City  :Kansas City
+**Case1:** State :MO;
+            City  :Kansas City
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/SuccessCase1.png)
 
-**Case2:** State :IL
-           City  :Chicago
+**Case2:** State :IL;
+            City  :Chicago
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/SuccessCase2.png)
 
 **When Invalid data is entered into the fields:**
-**Case1:** State :Empty
-           City  :Kansas City
+**Case1:** State :Null;
+            City  :Kansas City
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/Error_State.png)
 
-**Case2:** State : MO
-           City  : Empty
+**Case2:** State : MO;
+            City  : Empty
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/Error_City.png)
 
-**Case3:** State : MO
-           City  : Kansas(Typo)
+**Case3:** State : MO;
+            City  : Kansas(Typo)
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/Error_Details.png)
 
-**Case4:** State : Improper Data
-           City  : Improper Data
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/Error_Details.png)
+**Case4:** State : Null;
+            City  : Null
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/Error_None.png)
+
 
 **Responsibilities**
 Team member1: 50% of the code
@@ -68,5 +69,6 @@ https://github.com/harimanasag/ASE/wiki/ICP2-Weather-Report
 **References:**
 http://api.wunderground.com/api/4bbbc25f4f5946dd/conditions/q/state code/cityname.json
 https://www.csi.cuny.edu/sites/default/files/pdf/administration/ops/2letterstabbrev.pdf
+https://jsfiddle.net/meghanagabhushan/t0fn3a6h/
 
 
