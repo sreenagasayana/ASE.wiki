@@ -28,15 +28,39 @@ Requirement: To create a single page application using bootstrap framework1 and 
 Code is available in source folder
 Attached are the screenshots of the webpage:
 
-User Interface of the web application display:
+Display of the User Interface of the weather web application:
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/GUI.png)
 
+When Valid data is entered into the fields:
+eg1: State :MO 
+     City  :Kansas City
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/SuccessCase1.png)
 
-**Responsibilities of Team member1:**
-Installed all the mentioned softwares in the checklist in our respective systems.
+eg2: State :IL
+     City  :Chicago
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/SuccessCase2.png)
 
-**Responsibilities of Team member2:**
-Installed all the mentioned softwares in the checklist in our respective systems.
+When Invalid data is entered into the fields:
+Case1: State :Empty
+       City  :Kansas City
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/Error_State.png)
+
+Case2: State : MO
+       City  : Empty
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/Error_City.png)
+
+Case3: State : MO
+       City  : Kansas(Typo)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP2/Documentation/Error_Details.png)
+
+Case4: State : Improper Data
+       City  : Improper Data
+
+**Responsibilities**
+Team member1: 50% of the code
+Team member2: 50% of the code
 
 Please find the Wiki link of Team member2:
-https://github.com/harimanasag/ASE/wiki/ICP1-Installed-Softwares
+https://github.com/harimanasag/ASE/wiki/ICP2-Weather-Report
+
 
