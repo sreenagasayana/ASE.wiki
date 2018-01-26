@@ -1,6 +1,6 @@
 **Team member1:**
 
-` Name: Sree Naga Sayana`
+`Name: Sree Naga Sayana`
 
 `Class ID : 33`
 
@@ -23,7 +23,12 @@ MyGithub
 
 This Repository is created for ICP submissions and Lab Assignment submissions of Advanced Software Engineering CS-5551.
 
+Requirement: To create a single page application using bootstrap framework1 and the page should have two text fields that takes state code, city name and then the weather details of the city like temperature, wind, pressure, humidity etc should get displayed and this should be done using Bootstrap framework.
 
+Code is available in source folder
+Attached are the screenshots of the webpage:
+
+User Interface of the web application display:
 
 
 **Responsibilities of Team member1:**
