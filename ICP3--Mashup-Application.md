@@ -38,8 +38,7 @@ This Repository is created for ICP submissions and Lab Assignment submissions of
 * * UserName: ee3f194c-eb5e-4daf-bfed-bef4ac390c47
 * * Password: TS5t3IbHyE0T
 
-***Edamam Recipe's URL****
-
+**Edamam Recipe's URL**
 https://api.edamam.com/api/nutrition-data?app_id=2253b471&app_key=831adc4c7b56fa5e1d472aa4d8a68f80&ingr=%E2%80%9D1%20large%20apple%E2%80%9D
 
 Screenshot of the URL link for Edamam Recipe's Service:
