@@ -39,12 +39,14 @@ This Repository is created for ICP submissions and Lab Assignment submissions of
 * * Password: TS5t3IbHyE0T
 
 ***Edamam Recipe's URL****
+
 https://api.edamam.com/api/nutrition-data?app_id=2253b471&app_key=831adc4c7b56fa5e1d472aa4d8a68f80&ingr=%E2%80%9D1%20large%20apple%E2%80%9D
 
 Screenshot of the URL link for Edamam Recipe's Service:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP3/Documentation/edamam.PNG)
 
 ****Watson Text to Speech URL****:
+
 https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=ee3f194c-eb5e-4daf-bfed-bef4ac390c47&password=TS5t3IbHyE0T&text=SearchedKeyword
 
 Screenshot of the URL link for Watson Text to Speech Service:
