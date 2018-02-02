@@ -69,7 +69,9 @@ Screenshot of the URL link for Watson Text to Speech Service:
 * Screenshots are available in documentation folder
 
 **Responsibilities**
+
 Team member1: 50% of the code
+
 Team member2: 50% of the code
 
 **Please find the Wiki link of Team member2:**
