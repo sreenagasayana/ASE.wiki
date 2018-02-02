@@ -55,7 +55,7 @@ Screenshot of the URL link for Watson Text to Speech Service:
 * To make an application using Edamam url to display following info:Calories and Total Weight
 * To use Watson Text to speech api using the created Watson Text to speech URL to speak out the searched keyword
  Created an application which fetches the calories and total weight information upon entering any food item(say: 1 large apple).
-* * Frontend URL:
+* * Frontend GUI:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP3/Documentation/FrontEndGUI.PNG)
 * * Searched for 1 large apple details:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP3/Documentation/OutputScreen.PNG)
@@ -75,7 +75,7 @@ Team member1: 50% of the code
 Team member2: 50% of the code
 
 **Please find the Wiki link of Team member2:**
-
+https://github.com/harimanasag/ASE/wiki/ICP3-Mashup-Application
 
 **References:**
 https://console.bluemix.net/registration/?target=%2Fcatalog%2Fservices%2Fapi-connect%3Fcm_mmc%3DEarned-_-IBM%2BCloud_API%2BEconomy-_-WW_WW-_-API%2BConnect%2BPDP%2BPricing%2BTab_ov49843%26cm_mmca1%3D000000WT%26cm_mmca2%3D10002833%26cm_mc_uid%3D06581119368715047921334%26cm_mc_sid_50200000%3D1504792133%26cm_mc_sid_52640000%3D1504792164
