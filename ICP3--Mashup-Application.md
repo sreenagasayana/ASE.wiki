@@ -28,12 +28,25 @@ This Repository is created for ICP submissions and Lab Assignment submissions of
  ****To Create own necessary keys (Edamam and IBM Watson text to speech API’s) to complete assignment:****
 
 ****Edamam Recipe's URL****:
+Created a key for accessing the nutrition details of any food item using Edamam recipe's service.
+
+Key: 831adc4c7b56fa5e1d472aa4d8a68f80
+ID : 2253b471
+
+Created a key for converting text to speech using IBM Watson service.
+
+UserName: ee3f194c-eb5e-4daf-bfed-bef4ac390c47
+Password: TS5t3IbHyE0T
+
+***Edamam Recipe's URL****
 https://api.edamam.com/api/nutrition-data?app_id=2253b471&app_key=831adc4c7b56fa5e1d472aa4d8a68f80&ingr=%E2%80%9D1%20large%20apple%E2%80%9D
+
 
 ****Watson Text to Speech URL****:
 https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=ee3f194c-eb5e-4daf-bfed-bef4ac390c47&password=TS5t3IbHyE0T&text=SearchedKeyword
 
- ****To make an application using Edamam url to display following info:Calories and Total Weight:****
+ ****Requirement 2: To make an application using Edamam url to display following info:Calories and Total Weight:****
+
 
 
  ****To use Watson Text to speech api using the created Watson Text to speech URL to speak out the searched keyword:****
