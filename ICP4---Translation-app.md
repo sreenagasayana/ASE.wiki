@@ -34,6 +34,10 @@ This Repository is created for ICP submissions and Lab Assignment submissions of
 
 ****Changed the Translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to display the result****
 
+Description: The above task is accomplished by adding spinners to the source code(activity_translate.xml) and then passing the string values to the url in Activitytranslate.java. Below is the url link used.
+
+URL : https://translate.yandex.net/api/v1.5/tr.json/translate?"+"key=trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e." +"c0b0a88bea31ba51f72504cc0cc42cf891ed90d2&text=" + sourceText +"&" +"lang="+src+"-"+trgt+"&[format=plain]&[options=1]&[callback=set]
+
 ****Step1:****
 ****Created login page with my own login name and password****
 
