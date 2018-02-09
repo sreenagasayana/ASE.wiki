@@ -44,16 +44,13 @@ This Repository is created for ICP submissions and Lab Assignment submissions of
 ****Step2:****
 ****Error displaying when invalid username and password are entered:****
 
-****When invalid username and password was entered:****
+****When no username and password was entered:****
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.45.46%20AM.png)
 
-****When no username and password is entered:*****
+****When no password is entered:****
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.08%20AM.png)
 
 ****When no username is entered:****
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.08%20AM.png)
-
-****When no password is entered:****
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.27%20AM.png)
 
 ****When invalid username and password is entered:****
@@ -68,6 +65,7 @@ This Repository is created for ICP submissions and Lab Assignment submissions of
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.45.12%20AM.png)
 
 * Code is available in source folder
+
 * Screenshots are available in documentation folder
 
 **Responsibilities**
