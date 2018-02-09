@@ -25,7 +25,7 @@ This Repository is created for ICP submissions and Lab Assignment submissions of
 
 **Requirement 1:** 
 
- ****Changed the login username and password validation to my name and password:****
+****Changed the login username and password validation to my name and password:****
 
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%2010.00.52%20AM.png)
 
@@ -34,7 +34,7 @@ This Repository is created for ICP submissions and Lab Assignment submissions of
 
 ****Changed the Translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to display the result****
 
-***Step1:****
+****Step1:****
 ****Created login page with my own login name and password****
 
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.38.02%20AM.png)
