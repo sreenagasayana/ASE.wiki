@@ -82,3 +82,6 @@ Team member2: 50% of the code
 
 
 **References:**
+Source code ICP4
+https://developer.android.com/guide/topics/ui/controls/spinner.html
+https://www.mkyong.com/android/android-spinner-drop-down-list-example/
