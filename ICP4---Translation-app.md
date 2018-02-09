@@ -27,44 +27,45 @@ This Repository is created for ICP submissions and Lab Assignment submissions of
 
  ****Changed the login username and password validation to my name and password:****
 
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%2010.00.52%20AM.png)
 
-
-* Created a key for accessing the nutrition details of any food item using Edamam recipe's service.
-
-* * Key: 831adc4c7b56fa5e1d472aa4d8a68f80
-* * ID : 2253b471
-
-* Created a key for converting text to speech using IBM Watson service.
-
-* * UserName: ee3f194c-eb5e-4daf-bfed-bef4ac390c47
-* * Password: TS5t3IbHyE0T
-
-***Edamam Recipe's URL****
-https://api.edamam.com/api/nutrition-data?app_id=2253b471&app_key=831adc4c7b56fa5e1d472aa4d8a68f80&ingr=%E2%80%9D1%20large%20apple%E2%80%9D
-
-Screenshot of the URL link for Edamam Recipe's Service:
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP3/Documentation/edamam.PNG)
-
-****Watson Text to Speech URL****:
-https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=ee3f194c-eb5e-4daf-bfed-bef4ac390c47&password=TS5t3IbHyE0T&text=SearchedKeyword
-
-Screenshot of the URL link for Watson Text to Speech Service:
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP3/Documentation/Watson.PNG)
 
 **Requirement 2:**
 
-* To make an application using Edamam url to display following info:Calories and Total Weight
-* To use Watson Text to speech api using the created Watson Text to speech URL to speak out the searched keyword
- Created an application which fetches the calories and total weight information upon entering any food item(say: 1 large apple).
-* * Frontend URL:
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP3/Documentation/FrontEndGUI.PNG)
-* * Searched for 1 large apple details:
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP3/Documentation/OutputScreen.PNG)
-* * Searched for 1 large strawberry details:
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP3/Documentation/OutputScreen2.PNG)
-* * After selecting the play nutrition details, the app is going to read out the displayed details of the food item
-* * Display of error when no value is entered in the field:
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP3/Documentation/EmptyError.PNG)
+****Changed the Translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to display the result****
+
+***Step1:****
+****Created login page with my own login name and password****
+
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.38.02%20AM.png)
+
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.44.19%20AM.png)
+
+****Step2:****
+****Error displaying when invalid username and password are entered:****
+
+****When invalid username and password was entered:****
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.45.46%20AM.png)
+
+****When no username and password is entered:*****
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.08%20AM.png)
+
+****When no username is entered:****
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.08%20AM.png)
+
+****When no password is entered:****
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.27%20AM.png)
+
+****When invalid username and password is entered:****
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.53%20AM.png)
+
+****Step3:****
+****Translation Activity****
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.44.38%20AM.png)
+
+****Source language:English****
+****Translated Language: Telugu****
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.45.12%20AM.png)
 
 * Code is available in source folder
 * Screenshots are available in documentation folder
@@ -79,4 +80,3 @@ Team member2: 50% of the code
 
 
 **References:**
-https://console.bluemix.net/registration/?target=%2Fcatalog%2Fservices%2Fapi-connect%3Fcm_mmc%3DEarned-_-IBM%2BCloud_API%2BEconomy-_-WW_WW-_-API%2BConnect%2BPDP%2BPricing%2BTab_ov49843%26cm_mmca1%3D000000WT%26cm_mmca2%3D10002833%26cm_mc_uid%3D06581119368715047921334%26cm_mc_sid_50200000%3D1504792133%26cm_mc_sid_52640000%3D1504792164
