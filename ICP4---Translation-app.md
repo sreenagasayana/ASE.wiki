@@ -54,13 +54,13 @@ We have added spinner feature
 ****When no username and password was entered:****
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.45.46%20AM.png)
 
-****When no password is entered:****
+****When no password was entered:****
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.08%20AM.png)
 
-****When no username is entered:****
+****When no username was entered:****
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.27%20AM.png)
 
-****When invalid username and password is entered:****
+****When invalid username and password was entered:****
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.53%20AM.png)
 
 ****Step3:****
