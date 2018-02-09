@@ -29,6 +29,8 @@ This Repository is created for ICP submissions and Lab Assignment submissions of
 
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%2010.00.52%20AM.png)
 
+We have added spinner feature
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%2012.22.57%20PM.png)
 
 **Requirement 2:**
 
@@ -46,8 +48,6 @@ https://translate.yandex.net/api/v1.5/tr.json/translate?"+"key=trnsl.1.1.2015102
 
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.44.19%20AM.png)
 
-We have added spinner feature
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%2012.22.57%20PM.png)
 ****Step2:****
 ****Error displaying when invalid username and password are entered:****
 
