@@ -23,12 +23,17 @@ MyGithub
 
 This Repository is created for ICP submissions and Lab Assignment submissions of Advanced Software Engineering CS-5551.
 
-Objective:
-To display user's current location along with latitude and longitude, once the display location button is clicked by the user, after the app is opened in an android device.
+**Objective:**
+To display user's current location along with latitude and longitude details with a marker point, once the display location button is clicked.
 
-We have modified the provided source code and created our homepage of the application as below:
+**Description:**
+We have modified the provided source code and created our homepage of the application.
+Please find the screenshot of the homepage below:
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP5/Documentation/Homepage.png)
 
-Once the display location option is selected, user can be able to view his location along with latitude and longitude details
+Once the display location option is selected, user can be able to view his location along with latitude and longitude details with a marker point. 
+Please find the screenshot below:
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP5/Documentation/Location.png)
 
 
 * Code is available in source folder
