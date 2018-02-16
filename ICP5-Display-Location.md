@@ -1,9 +1,9 @@
 **Team member1:**
 
-`Name: Sree Naga Sayana`
-`Class ID : 33`
-`TeaMail ID: ssmbg@mail.umkc.edu`
-`Professor : Dr.Yung Yung Lee`
+`Name: Sree Naga Sayana' .            
+`Class ID : 33` .        
+`TeaMail ID: ssmbg@mail.umkc.edu` .   
+`Professor : Dr.Yung Yung Lee` .   
 
 
 **Team member2:**
