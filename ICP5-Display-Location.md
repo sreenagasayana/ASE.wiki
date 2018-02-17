@@ -36,6 +36,10 @@ Once the display location option is selected, user can be able to view his locat
 Please find the screenshot below:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP5/Documentation/Location.png)
 
+**Responsibilities:**
+Team member1: Worked on Location part of the code
+Team member2: Worked on Marker part of the code
+
 **ICP5 part2**
 
 Bringing virtual Reality to Android Developments
@@ -61,9 +65,8 @@ Finally, achieved the required output:
 
 **Responsibilities**
 
-Team member1: 50% of the code
-
-Team member2: 50% of the code
+Team member1: Accomplished the task of bringing on virtual reality to Android Development on our respective systems.
+Team member2: Accomplished the task of bringing on virtual reality to Android Development on our respective systems.
 
 **Please find the Wiki link of Team member2:**
 
