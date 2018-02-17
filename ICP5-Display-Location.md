@@ -21,7 +21,7 @@
 
 MyGithub
 
-This Repository is created for ICP submissions and Lab Assignment submissions of Advanced Software Engineering CS-5551.
+This Repository is created for ICP submissions and Lab Assignment submissions of Advanced Software Engineering CS-5551.                                    
 **ICP5 Part1:**
 
 **Objective:**
