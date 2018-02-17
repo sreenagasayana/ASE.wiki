@@ -69,4 +69,6 @@ Team member2: 50% of the code
 
 
 **References:**
-https://developers.google.com/maps/documentation/android-api/current-place-tutorial
+https://developer.android.com/guide/topics/location/strategies.html
+https://stackoverflow.com/questions/33415033/getting-current-location-in-android-studio-app
+https://stackoverflow.com/questions/2227292/how-to-get-latitude-and-longitude-of-the-mobile-device-in-android
