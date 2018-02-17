@@ -35,6 +35,16 @@ Once the display location option is selected, user can be able to view his locat
 Please find the screenshot below:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP5/Documentation/Location.png)
 
+**ICP5 part2**
+Bringing virtual Reality to Android Developments
+Cloned the GVR SDK from the gvr-android-sdkGitHub repository by running the following command:
+gitclone https://github.com/googlevr/gvr-android-sdk.git
+
+Screenshot for the above action:
+
+Created new modules for Common, Commonwidget, videowidget
+
+
 
 * Code is available in source folder
 
