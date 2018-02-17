@@ -21,7 +21,8 @@
 
 MyGithub
 
-This Repository is created for ICP submissions and Lab Assignment submissions of Advanced Software Engineering CS-5551.                                    
+This Repository is created for ICP submissions and Lab Assignment submissions of Advanced Software Engineering CS-5551.   
+                                 
 **ICP5 Part1:**
 
 **Objective:**
@@ -68,10 +69,12 @@ Finally, achieved the required output:
 **Team member1:** Accomplished the task of bringing on virtual reality to Android Development on our respective systems.                                                           
 **Team member2:** Accomplished the task of bringing on virtual reality to Android Development on our respective systems.
 
-**Please find the Wiki link of Team member2:**
-
+**Please find the Wiki link of Team member2:**                                                
+https://github.com/harimanasag/ASE/wiki/ICP5-Current-location
 
 **References:**
-https://developer.android.com/guide/topics/location/strategies.html
-https://stackoverflow.com/questions/33415033/getting-current-location-in-android-studio-app
+https://developer.android.com/guide/topics/location/strategies.html                       
+https://stackoverflow.com/questions/33415033/getting-current-location-in-android-studio-app                
 https://stackoverflow.com/questions/2227292/how-to-get-latitude-and-longitude-of-the-mobile-device-in-android
+Source Code 5-1
+Source Code 5-2  
