@@ -22,6 +22,7 @@
 MyGithub
 
 This Repository is created for ICP submissions and Lab Assignment submissions of Advanced Software Engineering CS-5551.
+**ICP5 Part1:**
 
 **Objective:**
 To display user's current location along with latitude and longitude details with a marker point, once the display location button is clicked.
@@ -36,18 +37,26 @@ Please find the screenshot below:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP5/Documentation/Location.png)
 
 **ICP5 part2**
+
 Bringing virtual Reality to Android Developments
 Cloned the GVR SDK from the gvr-android-sdkGitHub repository by running the following command:
 gitclone https://github.com/googlevr/gvr-android-sdk.git
-
 Screenshot for the above action:
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP5/Documentation/Terminal.png)
 
-Created new modules for Common, Commonwidget, videowidget
+Created new modules for Common, Commonwidget, videowidget and can be seen in the below screenshot:
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP5/Documentation/common%2C%20commonwidget%2C%20videowidget.png)
 
+Added common, commonwidget, videowidget, exoplayer to the compiler in build.gradle (app) and synced them.
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP5/Documentation/Execution.png)
 
+Created layoutfile naming content_main.xml:
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP5/Documentation/Content_Layout.png)
+
+Finally, achieved the required output:
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP5/Documentation/Emulator.png)
 
 * Code is available in source folder
-
 * Screenshots are available in documentation folder
 
 **Responsibilities**
