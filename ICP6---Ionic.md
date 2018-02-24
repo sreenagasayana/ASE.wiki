@@ -81,9 +81,4 @@ https://ionicframework.com/docs/intro/tutorial/
 https://ionicframework.com/docs/intro/installation/                                                    
 https://www.youtube.com/watch?v=vPOF_DJJeF0                                                                     
 https://www.youtube.com/watch?v=VUqyImSCvzQ&t=53s
-                                                        
-Attachments area
-Preview YouTube video Login and Register App - Part 1: Ionic 3 Tutorial 9 (Intro)
-
-Preview YouTube video Login and Register App - Part 2: Ionic 3 Tutorial 10 (UI)
-
+                                       
