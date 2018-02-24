@@ -24,7 +24,7 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 _Create a simple ionic application using any of the ionic templates_                                        
 
 **Requirement 1:**                                                                                                                                          
-Ionic installation                                                                          
+Ionic installation                                                                                                             
 **Prerequisites:** Installation of node and npm                                                                 
 We have installed both node and npm successfully as part of ICP 1.                                               
 As part of ICP 6 we have installed ionic and cordova through command prompt.
@@ -35,26 +35,26 @@ Please find the screen shot below:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/Ionic%20cordova%20install.PNG)
 
 **Requirement 2:**                                                                                            
-Created first ionic app with the app name myapp.
-App is created with the command : ionic start myapp blank
+Created first ionic app with the app name myapp.                                    
+App is created with the command : ionic start myapp blank                                   
 Please find the screen shot below:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/myapp%20creation.PNG)
 
 **Requirement 3:**                                                                                                                                                              
-Cordova  stores the plugins  that you  add  to your project.
-Plugins  are added  by  the  command: ionic plugin add {plugin}
+Cordova  stores the plugins  that you  add  to your project.                                    
+Plugins  are added  by  the  command: ionic plugin add {plugin}                                      
 Please find the screen shot below:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/plugin.PNG)
 
 **Requirement 4:**                                                                                                                                                                        
-Created two file home and registration files in Brackets
+Created two file home and registration files in Brackets                                          
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/home%20page.PNG)
 
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/Registration%20code.PNG)
 
 **Requirement 5**                                                                    
-Run the app in the generated ionic application folder (myapp folder)                                      
-Application will run with the command : ionic serve                                 
+Run the app in the generated ionic application folder (myapp folder)                                                                 
+Application will run with the command : ionic serve                                                      
 Please find the screen shot below:                                                                                                           
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/myapp%20output.PNG)
 
@@ -69,7 +69,7 @@ Please find the screen shots below:
 * Screenshots are available in documentation folder
 
 **Responsibilities**                                                                                     
-Team member1: Installation of ionic, creation of login and registration pages in respective systems
+Team member1: Installation of ionic, creation of login and registration pages in respective systems                    
 Team member2: Installation of ionic, creation of login and registration pages in respective systems
 
 **Please find the Wiki link of Team member2:**                                                                  
