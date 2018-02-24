@@ -35,14 +35,14 @@ Please find the screen shot below:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/Ionic%20cordova%20install.PNG)
 
 **Requirement 2:**                                                                                            
-Created first ionic app with the app name myapp.                                    
-App is created with the command : ionic start myapp blank                                   
+Created first ionic app with the app name myapp.                                             
+App is created with the command : _ionic start myapp blank_                                                    
 Please find the screen shot below:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/myapp%20creation.PNG)
 
 **Requirement 3:**                                                                                                                                                              
 Cordova  stores the plugins  that you  add  to your project.                                    
-Plugins  are added  by  the  command: ionic plugin add {plugin}                                      
+Plugins  are added  by  the  command: _ionic plugin add {plugin}_                                      
 Please find the screen shot below:
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/plugin.PNG)
 
@@ -54,7 +54,7 @@ Created two file home and registration files in Brackets
 
 **Requirement 5**                                                                    
 Run the app in the generated ionic application folder (myapp folder)                                                                 
-Application will run with the command : ionic serve                                                      
+Application will run with the command : _ionic serve_                                                      
 Please find the screen shot below:                                                                                                           
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/myapp%20output.PNG)
 
