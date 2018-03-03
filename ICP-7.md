@@ -3,7 +3,7 @@
 
 > Class Id : 33
 
-> Mail-id : ssmbg@mail.umkc.edu
+> Mail-id : hgq2v@mail.umkc.edu
 
 > Professor : Yung Yung Lee
 
@@ -18,67 +18,57 @@
 
 MyGithub
 
-This Repository is created for the fulfillment of course: Advanced Software Engineering CS-5551 In class programming assignment submissions
+This Repository is created for the fulfillment of course: Advanced Software Engineering CS-5551 Lab tutorials
+
+***
 
 **Task for ICP7:**                                                                                
-_Create a simple ionic application using any of the ionic templates_                                        
+_**1.Create your own firebase account enable authentication using email and password                                                         
+2.Make changes to the code to save image to the users respective account such that when he login again it should display the previously stored images**_       
 
-**Requirement 1:**                                                                                                                                          
-Ionic installation                                                                                                             
-**Prerequisites:** Installation of node and npm                                                                 
-We have installed both node and npm successfully as part of ICP 1.                                               
-As part of ICP 6 we have installed ionic and cordova through command prompt.
-Installation is done with the command prompt: _npm install -g ionic cordova_             
-Please find the screen shot below: 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/Ionic%20install.PNG)
+***
+                                     
+**Requirement 1:**                                                                        
+Creation of firebase account.                                            
+Created a new project in `https://console.firebase.google.com` for firebase account and started authentication and database rights.            
 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/Ionic%20cordova%20install.PNG)
+Please find the screen shots below:                                                                 
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/firebase%20db.PNG)
 
-**Requirement 2:**                                                                                            
-Created first ionic app with the app name myapp.                                             
-App is created with the command : _ionic start myapp blank_                                                    
-Please find the screen shot below:
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/myapp%20creation.PNG)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/signin%20in%20firebase.PNG)
 
-**Requirement 3:**                                                                                                                                                              
-Cordova  stores the plugins  that you  add  to your project.                                    
-Plugins  are added  by  the  command: _ionic plugin add {plugin}_                                      
-Please find the screen shot below:
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/plugin.PNG)
+**Requirement 2:**                                                                                   
+Generated web based keys in fire base:                                                                    
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/Firebase%20keys.PNG)
 
-**Requirement 4:**                                                                                                                                                                        
-Created two file home and registration files in Brackets                                          
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/home%20page.PNG)
+Added the angular.min.js,  firebase.js, angularfire.min.js script tags and fire base keys in our code index.html in order to storage the data in the account.                                                                  
+![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/index%20html%20key.PNG)          
 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/Registration%20code.PNG)
+Executed the code in the command promt and obtained respective output.                   
+Please find the screen shots below:
 
-**Requirement 5**                                                                    
-Run the app in the generated ionic application folder (myapp folder)                                                                 
-Application will run with the command : _ionic serve_                                                      
-Please find the screen shot below:                                                                                                           
-![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/myapp%20output.PNG)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/commands.PNG)
 
-**Conclusion**                                                                      
-We have made changes in the template to display login page and registration page                                      
-Please find the screen shots below:                                                                                                                        
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/Signin%20page.PNG)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/android%20run.PNG)
 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP6/Documentation/Registration.PNG)
-                                                                                  
-* Code is available in source folder
-* Screenshots are available in documentation folder
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/login%20page.PNG)
 
-**Responsibilities**                                                                                     
-Team member1: Installation of ionic, creation of login and registration pages in respective systems                    
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/login%20page.jpeg)
+
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/output%20page.jpeg)               
+
+* Code is available in source folder                       
+* Screenshots are available in documentation folder                       
+
+**Responsibilities**                                                                                                      
+Team member1: Installation of ionic, creation of login and registration pages in respective systems
 Team member2: Installation of ionic, creation of login and registration pages in respective systems
 
-**Please find the Wiki link of Team member2:**                                                                  
-https://github.com/harimanasag/ASE/wiki/ICP6-Ionic
+**Please find the Wiki link of Team member2:**                                                                                   
+https://github.com/sreenagasayana/ASE/wiki/ICP7
 
-**References:**                                                                         
-https://ionicframework.com/docs/intro/installation/                                                                                       
-https://ionicframework.com/docs/intro/tutorial/                                              
-https://ionicframework.com/docs/intro/installation/                                                    
-https://www.youtube.com/watch?v=vPOF_DJJeF0                                                                     
-https://www.youtube.com/watch?v=VUqyImSCvzQ&t=53s
+**References:**                                                                                                    
+https://www.youtube.com/watch?v=37cYKFLbW_U                                                                    
+Source code 7                                                                                                
+Tutorial 7         
                                        
