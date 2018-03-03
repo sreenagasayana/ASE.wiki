@@ -48,13 +48,9 @@ Executed the code in the command promt and obtained respective output.
 Please find the screen shots below:
 
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/commands.PNG)
-
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/android%20run.PNG)
-
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/login%20page.PNG)
-
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/login%20page.jpeg)
-
 ![](https://github.com/sreenagasayana/ASE/blob/master/ICP7/Documentation/output%20page.jpeg)               
 
 * Code is available in source folder                       
