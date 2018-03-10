@@ -23,12 +23,12 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 ***
 
 **Task for ICP8:**                                                                                
-_**1.Use your project's specific web service and display relevant results (make sure you justify to TA)     
-2.REST calling should be on the server side and parse the data to the frontend**_   
+**1.Use your project's specific web service and display relevant results (make sure you justify to TA)     
+2.REST calling should be on the server side and parse the data to the frontend** 
 
 ***
                                      
-**Requirement 1:**                                                                        
+**Requirements:**                                                                        
 
 Our project is based on Smart shopping - Food
 
