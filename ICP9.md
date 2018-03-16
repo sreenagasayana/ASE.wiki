@@ -43,15 +43,15 @@ Installed the following modules respectively.
 `npm install express --save` 
 
 Please find the screen shots below:
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/install1.PNG)         
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/install1.png)         
 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/install2.PNG)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/install2.png)
 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/install3.PNG)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/install3.png)
 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/install4.PNG)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/install4.png)
 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/install5.PNG)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/install5.png)
 
 ***
 
