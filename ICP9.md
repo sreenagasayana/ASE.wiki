@@ -60,26 +60,26 @@ Please find the screen shots below:
 Logged into Mlabs and created a database acount.
 Please find the screenshots below.
 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/database%20name.PNG)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/database%20name.png)
 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/database%20user.PNG)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/database%20user.png)
 
 ***
 
 **Code snippet of connecting to mongodb**
-![](https://github.com/sreenagsayana/ASE/blob/master/ICP9/Documentation/code%20mongoDBconnection.PNG)                  
+![](https://github.com/sreenagsayana/ASE/blob/master/ICP9/Documentation/code%20mongoDBconnection.png)                  
 
 ***
 
 **Inserted Data to MongoDB using NodeJS**                                                        
 Code snippet                                                                                 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/code%20mongoInsert%20js.PNG)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/code%20mongoInsert%20js.png)
 
 Executed the code in command prompt, respective screen shot is placed below:
-![](https://github.com/sreenagsayana/ASE/blob/master/ICP9/Documentation/ouput%20MongoInsert.PNG)
+![](https://github.com/sreenagsayana/ASE/blob/master/ICP9/Documentation/ouput%20MongoInsert.png)
 
 Inserted records in Mlab                                               
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/output%20mlab%20com.PNG)
+![](https://github.com/sreenagasayana/ASE/blob/master/ICP9/Documentation/output%20mlab%20com.png)
 
 ***
 
