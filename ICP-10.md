@@ -22,15 +22,66 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 
 ***
 
-**Task for ICP10:**                                                                                
-                  
+**Task for ICP10:**                                                              
 
-* Code is available in source folder
-* Screenshots are available in documentation folder
+Change the webservice needed for your project and deploy it to cloud.
 
-**Responsibilities**                                                                                     
-Team member1: 50%
-Team member2: 50%
+***
+
+Logged in to `www.heroku.com` and                                                                    
+Installed `https://devcenter.heroku.com/articles/heroku-cli#download-and-install` for accessing Heroku Command Line Interface (CLI).                                                                       
+
+Installed heroku on winsows in command prompt with the following command                                 
+`install –g heroku-cli`                                                               
+Please find the screen shot below:                                                                 
+![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/install%20heroku%20cmd.PNG)
+
+Created an app on node js and we have added the starting point of js in package.js file.             
+Ran the following command.                                       
+`npm install express --save`                                                                
+
+Please find the screen shot below:
+![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/express%20save.PNG)
+
+Used the following command for deploying the Heroku Application.
+
+`git init`                                              
+
+`git add .`                                                                           
+    
+`heroku --version`
+
+`git add .`
+
+`git commit -am "icp10"`
+
+`heroku create`
+
+`git push --set-upstream https://serene-scrubland-29493.herokuapp.com/ master`
+
+please find the screen shots below:
+![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/git%20init.PNG)
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/heroku%20login.PNG)
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/git%20add.PNG)
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/heroku%20create.PNG)
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/output%20command%20prompt.PNG)
+
+Once the code is pushed to the could, we can access the webpage from the dashboard or with the url generated.
+
+Please find the sreenshot below:
+![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/output%20command%20prompt.PNG)
+
+
+* Code is available in source folder                                                                                                                                       
+* Screenshots are available in documentation folder                                                                                                                  
+
+**Responsibilities**                                                                                                                                                                     
+Team member 1: Activated recipe account and worked on code in respective systems.                                   
+Team member 2: Activated recipe account and worked on code in respective systems.
 
 **Please find the Wiki link of Team member2:**                                                                  
 https://github.com/harimanasag/ASE/wiki/ICP10
