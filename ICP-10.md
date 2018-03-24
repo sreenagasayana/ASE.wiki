@@ -23,7 +23,7 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 ***
 
 **Task for ICP10:**                                                                                
-                                       
+                  
 
 * Code is available in source folder
 * Screenshots are available in documentation folder
