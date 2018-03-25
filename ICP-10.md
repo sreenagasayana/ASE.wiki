@@ -22,8 +22,7 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 
 ***
 
-**Task for ICP10:**                                                              
-
+**Task for ICP10:**
 Change the webservice needed for your project and deploy it to cloud.
 
 ***
@@ -38,6 +37,9 @@ Please find the screen shot below:
 
 Created an app on node js and we have added the starting point of js in package.js file.             
 Ran the following command.                                       
+
+`heroku login`
+
 `npm install express --save`                                                                
 
 Please find the screen shot below:
@@ -49,15 +51,11 @@ Used the following command for deploying the Heroku Application.
 
 `git add .`                                                                           
     
-`heroku --version`
-
-`git add .`
-
 `git commit -am "icp10"`
 
 `heroku create`
 
-`git push --set-upstream https://serene-scrubland-29493.herokuapp.com/ master`
+`git push --set-upstream https://git.heroku.com/blooming-meadow-33075.git master`
 
 please find the screen shots below:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/git%20init.PNG)
@@ -66,8 +64,6 @@ please find the screen shots below:
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/git%20add.PNG)
 
-![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/heroku%20create.PNG)
-
 ![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/output%20command%20prompt.PNG)
 
 Once the code is pushed to the could, we can access the webpage from the dashboard or with the url generated.
@@ -75,6 +71,17 @@ Once the code is pushed to the could, we can access the webpage from the dashboa
 Please find the sreenshot below:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/output%20command%20prompt.PNG)
 
+As displayed above, build is successfully built.
+
+Opened heroku web page to check for build app. Screenshot is attached below.
+![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/heroku.PNG)
+
+In Personal-> overview page we can view the build code and can open the app.
+Screenshot displayed below:
+![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/deployment%20successful.PNG)
+
+On click of open app, deployed webpage is displayed as follows.
+![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/ouput%20web%20page.PNG)
 
 * Code is available in source folder                                                                                                                                       
 * Screenshots are available in documentation folder                                                                                                                  
